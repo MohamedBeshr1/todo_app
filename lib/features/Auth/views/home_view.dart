@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
+import 'package:task_nti1/features/Auth/views/AddTaskPage.dart';
+import 'package:task_nti1/features/Auth/views/profile.dart';
 import 'package:task_nti1/features/Auth/views/tasks_view.dart';
 
 class HomeView extends StatelessWidget {
@@ -15,36 +17,46 @@ class HomeView extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Row(
-                children: [
-                  CircleAvatar(
-                    radius: 28, 
-                    backgroundColor: Colors.white, 
-                    backgroundImage: const AssetImage(
-                      "assets/images/GettyImages-1315607788 2.png",
+              GestureDetector(
+                onTap: (){
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (context) => const ProfilePage(),
                     ),
-                  ),
-                  const SizedBox(width: 10),
-                  const Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        "Hello!",
-                        style: TextStyle(
-                          fontSize: 14,
-                          color: Colors.black54,
-                        ),
+                  );
+                },
+                child: Row(
+                  children: [
+                    CircleAvatar(
+                      radius: 28, 
+                      backgroundColor: Colors.white, 
+                      backgroundImage: const AssetImage(
+                        "assets/images/GettyImages-1315607788 2.png",
                       ),
-                      Text(
-                        "Mohamed Beshr",
-                        style: TextStyle(
-                          fontSize: 18,
-                          fontWeight: FontWeight.w500,
+                    ),
+                    const SizedBox(width: 10),
+                    const Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          "Hello!",
+                          style: TextStyle(
+                            fontSize: 14,
+                            color: Colors.black54,
+                          ),
                         ),
-                      ),
-                    ],
-                  ),
-                ],
+                        Text(
+                          "Mohamed Beshr",
+                          style: TextStyle(
+                            fontSize: 18,
+                            fontWeight: FontWeight.w500,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ],
+                ),
               ),
 
               const SizedBox(height: 50),
@@ -88,6 +100,12 @@ class HomeView extends StatelessWidget {
       floatingActionButton: FloatingActionButton(
         backgroundColor: const Color(0xFF149954),
         onPressed: () {
+          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (context) =>  AddTaskPage(),
+                            ),
+                          );
         },
         child: const Icon(Icons.note_add, size: 28),
       ),

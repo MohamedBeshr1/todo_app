@@ -33,6 +33,31 @@
   <link rel="manifest" href="manifest.json">
 </head>
 <body>
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-analytics.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-firestore.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-storage.js"></script>
+
+  <!-- Firebase Config -->
+  <script>
+    const firebaseConfig = {
+      apiKey: "AIzaSyCAKdR-zicEvXlpYrBOYVK-Ch9xVeavb1I",
+      authDomain: "flutternti-fire2025.firebaseapp.com",
+      projectId: "flutternti-fire2025",
+      storageBucket: "flutternti-fire2025.firebasestorage.app",
+      messagingSenderId: "901567691912",
+      appId: "1:901567691912:web:408636bf45a5b6f14b733d",
+      measurementId: "G-SW02VPC5GW"
+    };
+
+    // Initialize Firebase
+    firebase.initializeApp(firebaseConfig);
+    firebase.analytics();
+  </script>
+
+  <!-- Flutter App -->
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>

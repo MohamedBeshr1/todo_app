@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "901567691912",
+    "project_id": "flutternti-fire2025",
+    "storage_bucket": "flutternti-fire2025.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:901567691912:android:8d2ab980e3752c384b733d",
+        "android_client_info": {
+          "package_name": "com.example.task_nti1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBi2elgTyTjfEMqr7EaMbJOxXxtzZmhnJY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:901567691912:android:fa6ab636ec90ac024b733d",
+        "android_client_info": {
+          "package_name": "com.example.task_nti1.new"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBi2elgTyTjfEMqr7EaMbJOxXxtzZmhnJY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
